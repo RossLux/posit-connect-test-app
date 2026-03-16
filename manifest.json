@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "locale": "English_United States.1251",
+  "metadata": {
+    "appmode": "python-shiny",
+    "entrypoint": "app"
+  },
+  "python": {
+    "version": "3.11.9",
+    "package_manager": {
+      "name": "pip",
+      "version": "24.0",
+      "package_file": "requirements.txt"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "acc9dc7990b6b836911274b5d6c1ca81"
+    },
+    "app.py": {
+      "checksum": "a96221ca63007decdc38694f50542e2f"
+    },
+    "data/sample.csv": {
+      "checksum": "4cbdcdc22f5bf43fb0cfe9d8c96aee40"
+    }
+  }
+}
